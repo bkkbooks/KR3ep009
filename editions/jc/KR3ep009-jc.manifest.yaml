@@ -1,0 +1,1884 @@
+canonical_identifier: bkk:krp/KR3ep009/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ep009/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 未刻本葉氏醫案
+  identifiers:
+    krp: KR3ep009
+  tags:
+    kr-categories: KR3ep
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep009.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ep009_000-jc.yaml, hash: 'sha256:9889400ab7ce094fc146246b153e3db19e6dbdaaff60ec0b455600c05eccf842'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ep009_000-jc.markers.yaml, hash: 'sha256:04605c641d77cab07488d8331718f4183c2892b781970b5a8de6b2ffb750d50c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 766
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 32173
+  label: 方桉
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d8
+    span:
+    - body
+    - 50
+    - 195
+  label: 小建中湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d9
+    span:
+    - body
+    - 195
+    - 413
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d10
+    span:
+    - body
+    - 413
+    - 700
+  label: 固攝下焦方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d11
+    span:
+    - body
+    - 700
+    - 859
+  label: 溫膽湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d12
+    span:
+    - body
+    - 859
+    - 980
+  label: 四磨飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d13
+    span:
+    - body
+    - 980
+    - 1067
+  label: 六君子湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d14
+    span:
+    - body
+    - 1067
+    - 1111
+  label: 濟生腎氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d15
+    span:
+    - body
+    - 1111
+    - 1254
+  label: 八味丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d16
+    span:
+    - body
+    - 1254
+    - 1540
+  label: 天真丹
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d17
+    span:
+    - body
+    - 1540
+    - 1576
+  label: 大補陰丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d18
+    span:
+    - body
+    - 1576
+    - 1798
+  label: 大針砂丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d19
+    span:
+    - body
+    - 1798
+    - 1878
+  label: 小建中湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d20
+    span:
+    - body
+    - 1878
+    - 2215
+  label: 大補陰湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d21
+    span:
+    - body
+    - 2215
+    - 2253
+  label: 真武丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d22
+    span:
+    - body
+    - 2253
+    - 2364
+  label: 黃芩瀉白散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d23
+    span:
+    - body
+    - 2364
+    - 2623
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d24
+    span:
+    - body
+    - 2623
+    - 2961
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d25
+    span:
+    - body
+    - 2961
+    - 3031
+  label: 大補陰湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d26
+    span:
+    - body
+    - 3031
+    - 3394
+  label: 貞元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d27
+    span:
+    - body
+    - 3394
+    - 3444
+  label: 虎杖散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d28
+    span:
+    - body
+    - 3444
+    - 3517
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d29
+    span:
+    - body
+    - 3517
+    - 3650
+  label: 瀉白散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d30
+    span:
+    - body
+    - 3650
+    - 3657
+  label: 真元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d31
+    span:
+    - body
+    - 3657
+    - 3914
+  label: 越鞠丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d32
+    span:
+    - body
+    - 3914
+    - 4023
+  label: 半夏延胡酒法丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d33
+    span:
+    - body
+    - 4023
+    - 4276
+  label: 朮附湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d34
+    span:
+    - body
+    - 4276
+    - 4311
+  label: 香砂枳朮丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d35
+    span:
+    - body
+    - 4311
+    - 4556
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d36
+    span:
+    - body
+    - 4556
+    - 4651
+  label: 真武丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d37
+    span:
+    - body
+    - 4651
+    - 4669
+  label: 桂七味丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d38
+    span:
+    - body
+    - 4669
+    - 4676
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d39
+    span:
+    - body
+    - 4676
+    - 4727
+  label: 栝蔞桂枝湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d40
+    span:
+    - body
+    - 4727
+    - 4852
+  label: 疏肝散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d41
+    span:
+    - body
+    - 4852
+    - 5126
+  label: 四神丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d42
+    span:
+    - body
+    - 5126
+    - 5143
+  label: 茯苓桂枝五味甘草湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d43
+    span:
+    - body
+    - 5143
+    - 5415
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d44
+    span:
+    - body
+    - 5415
+    - 5510
+  label: 桂七味丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d45
+    span:
+    - body
+    - 5510
+    - 5842
+  label: 貞元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d46
+    span:
+    - body
+    - 5842
+    - 5969
+  label: 貞元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d47
+    span:
+    - body
+    - 5969
+    - 6148
+  label: 苓薑朮桂湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d48
+    span:
+    - body
+    - 6148
+    - 6466
+  label: 滋腎丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d49
+    span:
+    - body
+    - 6466
+    - 6627
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d50
+    span:
+    - body
+    - 6627
+    - 7131
+  label: 桂七味丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d51
+    span:
+    - body
+    - 7131
+    - 7228
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d52
+    span:
+    - body
+    - 7228
+    - 7355
+  label: 桂都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d53
+    span:
+    - body
+    - 7355
+    - 7416
+  label: 高良薑延胡索紅棗皮煎湯丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d54
+    span:
+    - body
+    - 7416
+    - 7997
+  label: 旋覆花代赭湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d55
+    span:
+    - body
+    - 7997
+    - 8066
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d56
+    span:
+    - body
+    - 8066
+    - 8216
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d57
+    span:
+    - body
+    - 8216
+    - 8369
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d58
+    span:
+    - body
+    - 8369
+    - 8643
+  label: 補肺阿膠湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d59
+    span:
+    - body
+    - 8643
+    - 8790
+  label: 少陰附子湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d60
+    span:
+    - body
+    - 8790
+    - 8970
+  label: 杏仁桂枝湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d61
+    span:
+    - body
+    - 8970
+    - 9287
+  label: 豬肚丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d62
+    span:
+    - body
+    - 9287
+    - 9304
+  label: 枳半橘術丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d63
+    span:
+    - body
+    - 9304
+    - 9376
+  label: 八味丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d64
+    span:
+    - body
+    - 9376
+    - 9522
+  label: 金匱腎氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d65
+    span:
+    - body
+    - 9522
+    - 9613
+  label: 桂苓五味甘草湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d66
+    span:
+    - body
+    - 9613
+    - 9765
+  label: 茯苓桂枝甘草大棗湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d67
+    span:
+    - body
+    - 9765
+    - 9934
+  label: 人參固本湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d68
+    span:
+    - body
+    - 9934
+    - 10035
+  label: 小半夏湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d69
+    span:
+    - body
+    - 10035
+    - 10187
+  label: 茯苓桂枝五味甘草湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d70
+    span:
+    - body
+    - 10187
+    - 10374
+  label: 附都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d71
+    span:
+    - body
+    - 10374
+    - 10701
+  label: 外臺茯苓丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d72
+    span:
+    - body
+    - 10701
+    - 10714
+  label: 苓薑朮桂湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d73
+    span:
+    - body
+    - 10714
+    - 10735
+  label: 虎潛丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d74
+    span:
+    - body
+    - 10735
+    - 10914
+  label: 滋腎丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d75
+    span:
+    - body
+    - 10914
+    - 10996
+  label: 桂苓五味甘草湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d76
+    span:
+    - body
+    - 10996
+    - 11372
+  label: 貞元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d77
+    span:
+    - body
+    - 11372
+    - 11387
+  label: 栝蔞桂枝湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d78
+    span:
+    - body
+    - 11387
+    - 11396
+  label: 越鞠丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d79
+    span:
+    - body
+    - 11396
+    - 11514
+  label: 貞元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d80
+    span:
+    - body
+    - 11514
+    - 11547
+  label: 茯苓桂枝五味甘草湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d81
+    span:
+    - body
+    - 11547
+    - 11572
+  label: 黃芩瀉白散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d82
+    span:
+    - body
+    - 11572
+    - 11990
+  label: 加味逍遙散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d83
+    span:
+    - body
+    - 11990
+    - 12295
+  label: 烏賊骨丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d84
+    span:
+    - body
+    - 12295
+    - 12395
+  label: 黃芩湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d85
+    span:
+    - body
+    - 12395
+    - 12576
+  label: 小半夏湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d86
+    span:
+    - body
+    - 12576
+    - 12997
+  label: 豬肚丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d87
+    span:
+    - body
+    - 12997
+    - 13027
+  label: 黑珀散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d88
+    span:
+    - body
+    - 13027
+    - 13308
+  label: 小建中湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d89
+    span:
+    - body
+    - 13308
+    - 13349
+  label: 補中益氣湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d90
+    span:
+    - body
+    - 13349
+    - 13406
+  label: 黃芩瀉白散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d91
+    span:
+    - body
+    - 13406
+    - 13444
+  label: 朮附湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d92
+    span:
+    - body
+    - 13444
+    - 13521
+  label: 玉竹桂枝湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d93
+    span:
+    - body
+    - 13521
+    - 13633
+  label: 滾水法丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d94
+    span:
+    - body
+    - 13633
+    - 13703
+  label: 導赤散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d95
+    span:
+    - body
+    - 13703
+    - 13739
+  label: 桂七味丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d96
+    span:
+    - body
+    - 13739
+    - 15056
+  label: 絳礬丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d97
+    span:
+    - body
+    - 15056
+    - 15400
+  label: 黃芩瀉白散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d98
+    span:
+    - body
+    - 15400
+    - 15481
+  label: 桂枝白虎湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d99
+    span:
+    - body
+    - 15481
+    - 15658
+  label: 保元方案
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d100
+    span:
+    - body
+    - 15658
+    - 15747
+  label: 小半夏湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d101
+    span:
+    - body
+    - 15747
+    - 15787
+  label: 大補陰丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d102
+    span:
+    - body
+    - 15787
+    - 15860
+  label: 外臺茯苓飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d103
+    span:
+    - body
+    - 15860
+    - 15893
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d104
+    span:
+    - body
+    - 15893
+    - 16031
+  label: 桂枝白虎湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d105
+    span:
+    - body
+    - 16031
+    - 16036
+  label: 五苓散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d106
+    span:
+    - body
+    - 16036
+    - 16102
+  label: 蠲痛丹
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d107
+    span:
+    - body
+    - 16102
+    - 16163
+  label: 真元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d108
+    span:
+    - body
+    - 16163
+    - 16257
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d109
+    span:
+    - body
+    - 16257
+    - 16369
+  label: 小建中湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d110
+    span:
+    - body
+    - 16369
+    - 16496
+  label: 炙甘草湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d111
+    span:
+    - body
+    - 16496
+    - 17068
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d112
+    span:
+    - body
+    - 17068
+    - 17110
+  label: 大補陰湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d113
+    span:
+    - body
+    - 17110
+    - 17445
+  label: 小建中湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d114
+    span:
+    - body
+    - 17445
+    - 17458
+  label: 葦莖湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d115
+    span:
+    - body
+    - 17458
+    - 17809
+  label: 真元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d116
+    span:
+    - body
+    - 17809
+    - 18647
+  label: 茯苓桂枝五味甘草湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d117
+    span:
+    - body
+    - 18647
+    - 18792
+  label: 北沙參固本湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d118
+    span:
+    - body
+    - 18792
+    - 19019
+  label: 旋覆花湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d119
+    span:
+    - body
+    - 19019
+    - 19129
+  label: 越鞠丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d120
+    span:
+    - body
+    - 19129
+    - 19267
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d121
+    span:
+    - body
+    - 19267
+    - 19310
+  label: 補肺阿膠湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d122
+    span:
+    - body
+    - 19310
+    - 19370
+  label: 資生丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d123
+    span:
+    - body
+    - 19370
+    - 19453
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d124
+    span:
+    - body
+    - 19453
+    - 19545
+  label: 左金丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d125
+    span:
+    - body
+    - 19545
+    - 19553
+  label: 瀉白散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d126
+    span:
+    - body
+    - 19553
+    - 19782
+  label: 還少丹
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d127
+    span:
+    - body
+    - 19782
+    - 19890
+  label: 桂七味丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d128
+    span:
+    - body
+    - 19890
+    - 20020
+  label: 紅棗去核皮為丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d129
+    span:
+    - body
+    - 20020
+    - 20222
+  label: 陽旦湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d130
+    span:
+    - body
+    - 20222
+    - 20245
+  label: 濟生腎氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d131
+    span:
+    - body
+    - 20245
+    - 20611
+  label: 桂枝白虎湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d132
+    span:
+    - body
+    - 20611
+    - 20770
+  label: 天真丹
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d133
+    span:
+    - body
+    - 20770
+    - 20799
+  label: 貞元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d134
+    span:
+    - body
+    - 20799
+    - 21172
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d135
+    span:
+    - body
+    - 21172
+    - 21285
+  label: 桂七味湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d136
+    span:
+    - body
+    - 21285
+    - 21325
+  label: 葦莖湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d137
+    span:
+    - body
+    - 21325
+    - 21341
+  label: 還少丹
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d138
+    span:
+    - body
+    - 21341
+    - 21484
+  label: 絳礬丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d139
+    span:
+    - body
+    - 21484
+    - 21820
+  label: 苓薑朮桂湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d140
+    span:
+    - body
+    - 21820
+    - 22294
+  label: 阿魏丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d141
+    span:
+    - body
+    - 22294
+    - 22311
+  label: 桂苓五味甘草湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d142
+    span:
+    - body
+    - 22311
+    - 22350
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d143
+    span:
+    - body
+    - 22350
+    - 22517
+  label: 濟生腎氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d144
+    span:
+    - body
+    - 22517
+    - 22861
+  label: 葦莖湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d145
+    span:
+    - body
+    - 22861
+    - 22892
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d146
+    span:
+    - body
+    - 22892
+    - 23209
+  label: 半硫丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d147
+    span:
+    - body
+    - 23209
+    - 23424
+  label: 桂七味丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d148
+    span:
+    - body
+    - 23424
+    - 23810
+  label: 苓桂術薑湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d149
+    span:
+    - body
+    - 23810
+    - 24237
+  label: 桂苓五味甘草湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d150
+    span:
+    - body
+    - 24237
+    - 24570
+  label: 貞元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d151
+    span:
+    - body
+    - 24570
+    - 24621
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d152
+    span:
+    - body
+    - 24621
+    - 24646
+  label: 虎潛丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d153
+    span:
+    - body
+    - 24646
+    - 24702
+  label: 來復丹
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d154
+    span:
+    - body
+    - 24702
+    - 24940
+  label: 小建中湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d155
+    span:
+    - body
+    - 24940
+    - 24999
+  label: 大針砂丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d156
+    span:
+    - body
+    - 24999
+    - 25170
+  label: 真元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d157
+    span:
+    - body
+    - 25170
+    - 25189
+  label: 溫膽湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d158
+    span:
+    - body
+    - 25189
+    - 25291
+  label: 安蛔丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d159
+    span:
+    - body
+    - 25291
+    - 25460
+  label: 歸脾湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d160
+    span:
+    - body
+    - 25460
+    - 25499
+  label: 豬肚丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d161
+    span:
+    - body
+    - 25499
+    - 25528
+  label: 越鞠丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d162
+    span:
+    - body
+    - 25528
+    - 25566
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d163
+    span:
+    - body
+    - 25566
+    - 26198
+  label: 小建中湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d164
+    span:
+    - body
+    - 26198
+    - 26537
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d165
+    span:
+    - body
+    - 26537
+    - 26573
+  label: 真武丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d166
+    span:
+    - body
+    - 26573
+    - 26611
+  label: 旋覆代赭湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d167
+    span:
+    - body
+    - 26611
+    - 26619
+  label: 小建中湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d168
+    span:
+    - body
+    - 26619
+    - 27583
+  label: 香山丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d169
+    span:
+    - body
+    - 27583
+    - 27855
+  label: 小建中湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d170
+    span:
+    - body
+    - 27855
+    - 27950
+  label: 露姜飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d171
+    span:
+    - body
+    - 27950
+    - 27971
+  label: 黃耆建中湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d172
+    span:
+    - body
+    - 27971
+    - 28266
+  label: 都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d173
+    span:
+    - body
+    - 28266
+    - 28282
+  label: 茯苓五味桂枝甘草湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d174
+    span:
+    - body
+    - 28282
+    - 28653
+  label: 貞元飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d175
+    span:
+    - body
+    - 28653
+    - 28829
+  label: 阿魏丸一名鱉甲丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d176
+    span:
+    - body
+    - 28829
+    - 28902
+  label: 滋腎丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d177
+    span:
+    - body
+    - 28902
+    - 28995
+  label: 香砂枳朮丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d178
+    span:
+    - body
+    - 28995
+    - 29109
+  label: 真武湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d179
+    span:
+    - body
+    - 29109
+    - 29275
+  label: 茯苓桂枝湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d180
+    span:
+    - body
+    - 29275
+    - 29518
+  label: 溫膽湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d181
+    span:
+    - body
+    - 29518
+    - 29572
+  label: 五苓散
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d182
+    span:
+    - body
+    - 29572
+    - 29741
+  label: 真武丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d183
+    span:
+    - body
+    - 29741
+    - 29961
+  label: 黑地黃湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d184
+    span:
+    - body
+    - 29961
+    - 29997
+  label: 附都氣丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d185
+    span:
+    - body
+    - 29997
+    - 30413
+  label: 安蛔丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d186
+    span:
+    - body
+    - 30413
+    - 30478
+  label: 滋腎丸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d187
+    span:
+    - body
+    - 30478
+    - 30608
+  label: 葦莖湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d188
+    span:
+    - body
+    - 30608
+    - 31725
+  label: 小建中湯
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d189
+    span:
+    - body
+    - 31725
+    - 31841
+  label: 復診方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d190
+    span:
+    - body
+    - 31841
+    - 31951
+  label: 又診方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep009_jc_000-d3d191
+    span:
+    - body
+    - 31951
+    - 32173
+  label: 復診方
+  type: section
+  level: 2
+hash: sha256:222ec94d633af134e093e6d15bfbf8bce4cbe4d989832757d2880fbf715da1ee
