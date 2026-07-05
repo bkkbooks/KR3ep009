@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep009_000.yaml, hash: 'sha256:df32bdb8cb9e0ffc0fb55ecea06668d587fb69d3bdb31efc4ebf6488c2012c49'}
+  - {seq: 0, filename: KR3ep009_000.yaml, hash: 'sha256:9889400ab7ce094fc146246b153e3db19e6dbdaaff60ec0b455600c05eccf842'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep009_000.markers.yaml, hash: 'sha256:c7f94ca8ea6d66637cf952be0f896bdb43281d813e4d9cee8db58f75ef954d06'}
+  - {seq: 0, role: markers, filename: assets/KR3ep009_000.markers.yaml, hash: 'sha256:e57a708df78ec9598d3461a6adf8e9ec4a860df638a979d4dde8d8e42755f7b1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1881,7 +1881,4 @@ table_of_contents:
   label: 復診方
   type: section
   level: 2
-hash: sha256:b6631e93cdc98a1cfff6433531fa47bc7a4edff72cb1c88b89e1b0fcbd250097
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:93d49f711b87f0b3154893cf9cbd99cb382232b6f13eae8a865169fba5a49c30
