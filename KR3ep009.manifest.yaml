@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ep009/v1
 canonical_location: https://kanripo.org/bkk/KR3ep009/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 未刻本葉氏醫案
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep009_000.yaml, hash: 'sha256:9889400ab7ce094fc146246b153e3db19e6dbdaaff60ec0b455600c05eccf842'}
+  - {seq: 0, filename: KR3ep009_000.yaml, hash: 'sha256:5f7fa09ee0174624f2df605b8460a48101367fa87e7d7a3e58a04d6b170fc3a2'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep009_000.markers.yaml, hash: 'sha256:e57a708df78ec9598d3461a6adf8e9ec4a860df638a979d4dde8d8e42755f7b1'}
+  - {seq: 0, role: markers, filename: assets/KR3ep009_000.markers.yaml, hash: 'sha256:2be09418428ae2e4660596994f9f517a46033e20b4b6952e0000d90a9dfde1e4'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1881,4 +1881,7 @@ table_of_contents:
   label: 復診方
   type: section
   level: 2
-hash: sha256:93d49f711b87f0b3154893cf9cbd99cb382232b6f13eae8a865169fba5a49c30
+hash: sha256:c822b96301e08d0d60a41a0515103b8415487e3147f8b15999788531fd5fc864
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
